@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-13 09:43+0000\n"
-"PO-Revision-Date: 2026-12-01 19:05+0000\n"
+"PO-Revision-Date: 2026-12-03 14:04+0000\n"
 "Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
 "Language-Team: Armenian <https://l10n.elementaryos.org/projects/settings/"
 "locale-plug-extra/hy/>\n"
@@ -60,7 +60,7 @@ msgstr "Բարելավվել է արտադրողականությունը"
 
 #: data/locale.metainfo.xml.in:72
 msgid "A big redesign!"
-msgstr "Մեծ վերաձևավորում"
+msgstr "Մեծ վերաձևավորում!"
 
 #: data/locale.metainfo.xml.in:74
 msgid "Prevent fcitx5 packages from being installed"
