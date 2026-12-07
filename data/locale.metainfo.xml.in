@@ -29,6 +29,19 @@
   <update_contact>contact_at_elementary.io</update_contact>
 
   <releases>
+    <release version="8.0.4" date="2026-12-07" urgency="medium">
+      <description>
+        <p>Minor improvements:</p>
+        <ul>
+          <li>Updated translations</li>
+        </ul>
+      </description>
+      <issues>
+        <issue url="https://github.com/elementary/settings-locale/issues/246">System Settings crashes when changing the language to Esperanto</issue>
+        <issue url="https://github.com/elementary/settings-locale/issues/248">Formats dropdown is partly displayed in Cyrillic script</issue>
+      </issues>
+    </release>
+
     <release version="8.0.3" date="2025-11-17" urgency="medium">
       <description>
         <p>Minor improvements:</p>
